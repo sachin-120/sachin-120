@@ -7,10 +7,10 @@
 <!-- ======================= HERO ======================= -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b26,50:7c3aed,100:06b6d4&height=220&section=header&text=Sachin%20Santosh%20Sharma&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Java%20Backend%20%7C%20Spring%20Boot&descSize=18&descAlignY=60" alt="Sachin Santosh Sharma - Java Backend | Spring Boot" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b26,50:7c3aed,100:06b6d4&height=220&section=header&text=Sachin%20Santosh%20Sharma&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Java%20Backend%20%7C%20Spring%20Boot&descSize=20&descAlignY=60" alt="Sachin Santosh Sharma - Java Backend | Spring Boot" width="100%" />
 
 <a href="https://github.com/sachin-120">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3000&pause=1000&color=BB9AF7&center=true&vCenter=true&width=640&height=50&lines=Java+Backend+Developer;Spring+Boot+Developer;REST+API+Developer;Problem+Solver" alt="Java Backend Developer | Spring Boot Developer | REST API Developer | Problem Solver" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=BB9AF7&center=true&vCenter=true&width=640&height=50&lines=Java+Backend+Developer;Spring+Boot+Developer;REST+API+Developer;Problem+Solver" alt="Java Backend Developer | Spring Boot Developer | REST API Developer | Problem Solver" />
 </a>
 
 <br/>
