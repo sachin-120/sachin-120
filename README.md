@@ -188,7 +188,7 @@ Computer Science Engineering student at **Parul University, Vadodara** with a st
       <img src="https://img.shields.io/badge/Hibernate-1a1b26?style=flat-square&logo=hibernate&logoColor=BCAE79" alt="Hibernate" />
       <img src="https://img.shields.io/badge/MySQL-1a1b26?style=flat-square&logo=mysql&logoColor=4479A1" alt="MySQL" />
       <br/><br/>
-      <a href="https://github.com/sachin-120/REPLACE_WITH_REPO_NAME"><img src="https://img.shields.io/badge/View_Repository-7c3aed?style=for-the-badge&logo=github&logoColor=white" alt="View Task Management API repository" /></a>
+      <a href="https://github.com/sachin-120/TasKManagementApi"><img src="https://img.shields.io/badge/View_Repository-7c3aed?style=for-the-badge&logo=github&logoColor=white" alt="View Task Management API repository" /></a>
     </td>
   </tr>
 </table>
